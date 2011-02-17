@@ -6,4 +6,4 @@ If you want to give feedback to flask head over to "feedback.flask.pocoo.org":ht
 
 h2. Contents
 
-* [[PyCon 2011 Sprint]] - Discussions regarding the Pycon sprint go here instead.
+* [[Pycon-2011-sprint]] - Discussions regarding the Pycon sprint go here instead.
