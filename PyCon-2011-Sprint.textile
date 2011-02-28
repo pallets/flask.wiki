@@ -11,3 +11,4 @@ h2. Topics
 * Refactoring and Experimenting with Modules
 * Documentation proof-reading
 * Flask-Principal
+* Static file handling
