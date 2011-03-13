@@ -2,6 +2,7 @@ Welcome to the Flask PyCon 2011 Sprint Homepage.
 
 h2. Links
 
+* Room: Hanover E
 * "Attendees":http://us.pycon.org/2011/sprints/projects/#flask
 * "Mailinglist":http://flask.pocoo.org/mailinglist/
 
