@@ -13,3 +13,8 @@ h2. Topics
 * Documentation proof-reading
 * Flask-Principal
 * Static file handling
+
+h2. Issues to Work on
+
+* "Flask":https://github.com/mitsuhiko/flask/issues/labels/pycon-sprint
+* "Flask-SQLAlchemy":https://github.com/mitsuhiko/flask-sqlalchemy/issues/labels/pycon-sprint
