@@ -388,14 +388,13 @@ now you can go in your root, activate your virtual env and run `python run.py` .
      * Running on http://127.0.0.1:5000/
      * Restarting with reloader
 
-Open your web-browser at `http://127.0.0.1:5000/users/me/`, you should be redirected to the login page and see a link to the register page.
+Open your web-browser at [http://127.0.0.1:5000/users/me/], you should be redirected to the login page and see a link to the register page.
 
 # Other good practices
 
 ## Caching
 
 ## Javascript's namespace
-
 
 # Setting up your web server
 
