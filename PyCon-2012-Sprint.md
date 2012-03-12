@@ -40,6 +40,8 @@ https://github.com/mitsuhiko/flask/blob/website/flask_website/listings/extension
 
 http://flask.pocoo.org/extensions/
 
+**To update:** We need to be clear that extensions may depend on other extensions.  However, an approved extension may not depend on unapproved extensions.
+
 
 Extension Love
 --------------
