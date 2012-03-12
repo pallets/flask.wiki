@@ -90,3 +90,5 @@ Work through Issue Trackers
 ---------------------------
 
 *wilsaj:* Go through http://feedback.flask.pocoo.org/unhappy and either create issues (if verified) in the bug tracker or fix the documentation directly.  You can get the feedback as JSON if that helps (http://feedback.flask.pocoo.org/faq).
+
+*garbados:* Changed some of the writing in the docs to improve clarity.
