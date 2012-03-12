@@ -3,7 +3,7 @@ Participating
 
 My name is Ron, and I'm running the Flask sprint at PyCon 2012.
 
-All experience levels welcome (seriously!).  Location TBD.  Channel: #pocoo on freenode IRC. http://flask.pocoo.org/community/irc/ -- Committers will be present at the sprint, to integrate anything you can contribute.  :-)
+All experience levels welcome (seriously!).  Location: Bayshore.  Channel: #pocoo on freenode IRC. http://flask.pocoo.org/community/irc/ -- Committers will be present at the sprint, to integrate anything you can contribute.  :-)
 
 
 Windows
