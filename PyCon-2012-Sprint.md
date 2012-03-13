@@ -89,6 +89,6 @@ Done
 Work through Issue Trackers
 ---------------------------
 
-*wilsaj:* Went through http://feedback.flask.pocoo.org/unhappy and created issues (if verified) in the bug tracker. Misc doc fixes. Updated poweredby page so it doesn't require urls for source-code only projects.
+*wilsaj:* Went through http://feedback.flask.pocoo.org/unhappy and created issues (if verified) in the bug tracker. Misc doc fixes. Updated poweredby page so it doesn't require urls for source-code only projects. Added '_' support to werkzeug debugger.
 
 *garbados:* Changed some of the writing in the docs to improve clarity.
