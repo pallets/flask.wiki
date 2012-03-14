@@ -94,3 +94,5 @@ Work through Issue Trackers
 *garbados:* Changed some of the writing in the docs to improve clarity.
 
 *njl:* Half-a-dozen little bug fixes to Jinja2, Werkzeug, and Flask.
+
+*jamesls:* Fixed a small flask bug, reviewed a few extensions (bcrypt/testing), updated the docs for writing a flask extension, wrote the Flask-Shelve extension.
