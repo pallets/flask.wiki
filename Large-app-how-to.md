@@ -327,8 +327,8 @@ Jinja is integrated within Flask. One of the great feature of Jinja is the inher
             {% endfor %}
           </div>
         </div>
-        <div id="content>{% block content %}{% endblock%}</div>
-        <div id="footer>{% block footer %}{% endblock%}</div>
+        <div id="content">{% block content %}{% endblock%}</div>
+        <div id="footer">{% block footer %}{% endblock%}</div>
       </body>
     </html>
 ```
