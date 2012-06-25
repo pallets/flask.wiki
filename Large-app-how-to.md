@@ -387,7 +387,7 @@ Those templates will use a macro to automate the construction of html fields. Th
     {% endmacro %}
 ```
  
-## Settings up the app
+## Setting up the app
 
 Here is the `/app/__init__.py` :
 
