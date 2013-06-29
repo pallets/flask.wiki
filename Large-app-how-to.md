@@ -327,8 +327,8 @@ Jinja is integrated within Flask. One of the great features of Jinja is the inhe
             {% endfor %}
           </div>
         </div>
-        <div id="content">{% block content %}{% endblock%}</div>
-        <div id="footer">{% block footer %}{% endblock%}</div>
+        <div id="content">{% block content %}{% endblock %}</div>
+        <div id="footer">{% block footer %}{% endblock %}</div>
       </body>
     </html>
 ```
@@ -386,7 +386,16 @@ Those templates will use a macro to automate the construction of html fields. Th
         </div>
     {% endmacro %}
 ```
- 
+
+Finally, a simple `/app/templates/users/profile.html`:
+
+```jinja
+   {% extends "base.html" %}
+   {% block content %}
+     Hi {{ user.name }}!
+   {% endblock %}
+```
+
 ## Setting up the app
 
 Here is the `/app/__init__.py` :
