@@ -108,8 +108,8 @@ We'll create 4 modules, a user module (manage user's registration, login, lost p
     CSRF_SESSION_KEY = "somethingimpossibletoguess"
 
     RECAPTCHA_USE_SSL = False
-    RECAPTCHA_PUBLIC_KEY = 'blahblahblahblahblahblahblahblahblah'
-    RECAPTCHA_PRIVATE_KEY = 'blahblahblahblahblahblahprivate'
+    RECAPTCHA_PUBLIC_KEY = '6LeYIbsSAAAAACRPIllxA7wvXjIE411PfdB2gt2J'
+    RECAPTCHA_PRIVATE_KEY = '6LeYIbsSAAAAAJezaIq3Ft_hSTo0YtyeFG-JgRtu'
     RECAPTCHA_OPTIONS = {'theme': 'white'}
 ```
 
