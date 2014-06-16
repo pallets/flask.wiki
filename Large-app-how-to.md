@@ -334,7 +334,7 @@ Jinja is integrated within Flask. One of the great features of Jinja is the inhe
     </html>
 ```
 
-Now we won't have to redefine our html structure anymore, and any modification done on `base.py` will be visible on all your child templates. Here is the `/app/templates/users/register.html` template (It's a good habit to use the view name for the template file name).
+Now we won't have to redefine our html structure anymore, and any modification done on `base.html` will be visible on all your child templates. Here is the `/app/templates/users/register.html` template (It's a good habit to use the view name for the template file name).
 
 ```jinja
     {% extends "base.html" %}
