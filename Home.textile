@@ -2,8 +2,6 @@ Welcome to the Flask Project Development Hub.
 
 This wiki is intended only to concentrate development efforts.  It can be used to discuss ideas for issues, future directions or other development related discussions.  It is also our central landing place for sprints.  If you are a user of Flask and want to share some snippets, please use the "snippets website":http://flask.pocoo.org/snippets/ instead.
 
-If you want to give feedback to flask head over to "feedback.flask.pocoo.org":http://feedback.flask.pocoo.org/.
-
 h2. Contents
 
 * [[PyCon-2012-Sprint]]
